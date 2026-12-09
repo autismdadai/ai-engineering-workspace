@@ -1,13 +1,14 @@
 # Skills
 
-189 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. The skill files themselves are not here.
+190 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. The skill files themselves are not here.
 
-Total: 189 skills in this list. 11 more exist outside it: 3 draft skills, 1 plant identification skill in a plugin, 6 learned playbooks, and calming-parent-ai, for 200 altogether.
+Total: 190 skills in this list. 11 more exist outside it: 3 draft skills, 1 plant identification skill in a plugin, 6 learned playbooks, and calming-parent-ai, for 201 altogether.
 
-## Work (143)
+## Work (144)
 
 The skills the models use to work. The Planetary Council first, then the checks and utilities, then verification, RAG, attention, ReAct, training, eval, and the tools that hold the rest together.
 
+- **skill-builder-kit** — The builder kit that made every skill on this page: the omnibus guide, the example skill, and the build script.
 - **planetary-council** — Runs the Planetary Council when asked to run, convene or ask the council: sends a question to the planets and Planet X and writes a graded Council Brief. Not for simple one-planet questions.
 - **earth** — Earth, the council's synthesis planet: steel-mans each side, maps blind spots and gives one balanced view with an action. Use for multi-perspective answers. Not for fact-hunting or engineering.
 - **mercury** — Mercury, the council's truth-hunter: grades claims from Tier 1 Confirmed to Tier 4 Debunked using public records and OSINT. Use for hidden-history or disinformation checks. Not for engineering.
