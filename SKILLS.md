@@ -1,10 +1,10 @@
 # Skills
 
-190 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. The skill files themselves are not here.
+298 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. The skill files themselves are not here.
 
-Total: 190 skills in this list. 11 more exist outside it: 3 draft skills, 1 plant identification skill in a plugin, 6 learned playbooks, and calming-parent-ai, for 201 altogether.
+Total: 298 skills in this list. 11 more exist outside it: 3 draft skills, 1 plant identification skill in a plugin, 6 learned playbooks, and calming-parent-ai, for 309 altogether.
 
-## Work (144)
+## Work (252)
 
 The skills the models use to work. The Planetary Council first, then the checks and utilities, then verification, RAG, attention, ReAct, training, eval, and the tools that hold the rest together.
 
@@ -153,6 +153,138 @@ The skills the models use to work. The Planetary Council first, then the checks 
 - **markdown-chapter-splitter** — Splits multi-chapter Markdown manuals into standalone files with an index and integrity checks.
 - **mortgage-servicing-deadline-auditor** — Audits loan-servicing letters and computes federal (RESPA) and state deadlines.
 
+### Income lanes and coding languages (108)
+
+Built December 9, 2026, for the six automated income lanes and the coding-language set. Digital products first, then e-commerce, publishing, software, faceless content, trading, and the language basics.
+
+**Lane 3 — Digital Products / B2B (11)**
+
+- **cc0-license-auditor** — Audits an asset manifest before anything is bundled for sale: checks each asset's license against the bundling rules (CC0 and public domain free to sell, CC-BY sellable with attribution, CC-BY-NC and unknown licenses blocked), using Poly Haven,...
+- **checkout-fee-comparator** — Compares every $0-to-start checkout route for a digital product (Stripe, Whop, Paddle, Polar, Gumroad direct and Discover, Stripe Managed Payments, Sellfy) at one price, one monthly volume, and one international share, and ranks them by net per sale...
+- **gumroad-license-verifier** — Verifies Gumroad license keys for a sold digital product (code, starter kit, desktop tool) using Gumroad's public license API: builds the exact verify request, validates inputs, and parses a recorded response into a verdict.
+- **gumroad-product-launcher** — Takes a finished digital product (blueprint, template, guide, starter kit) from file to a live Gumroad listing: fee and break-even math, product-page draft, launch checklist, and pre-launch/launch-day/after-launch steps.
+- **make-blueprint-packager** — Packages a Make (make.com) scenario as a sellable blueprint: validates the exported blueprint JSON for structure, size, and hardcoded secrets, checks placeholders, and requires a setup guide naming the connections the buyer must recreate.
+- **merchant-of-record-fee-auditor** — Audits digital-product checkout fee models and Merchant of Record payouts across Gumroad (including hidden 2.9% + $0.30 direct card processing), Paddle, Polar Starter/Pro, Stripe Direct, and Stripe Managed Payments, flagging sunset platforms such as...
+- **multi-agent-sop-blueprint** — Designs a sellable multi-agent blueprint from a Standardized Operating Procedure: MetaGPT-style role assembly line (Product Manager, Architect, Engineer) with verification at every handoff, plus AutoGen-style conversable agents with...
+- **n8n-workflow-packager** — Packages an n8n workflow JSON into a sellable business-automation product: validates structure, strips and flags credentials and hardcoded secrets, checks every node is supported, writes the buyer setup guide, and runs the market test (check n8n.io...
+- **paddle-product-launcher** — Takes a finished digital product (blueprint, template, starter kit, code) from file to a live Paddle listing: fee and break-even math, product and price setup, sandbox test, and launch checklist.
+- **saas-starter-packager** — Picks and packages a SaaS starter kit as a sellable product: scores a starter against the must-have list (auth, Stripe checkout, dashboard, roles, subscription management, database, UI kit), compares the Next.js SaaS Starter against Open SaaS, and...
+- **stripe-payment-link-seller** — Sells a digital product with Stripe Payment Links or Checkout at the lowest per-sale fee in the lane: fee and break-even math, the four file-delivery routes, and a launch checklist gate.
+
+**Lane 5 — E-Commerce / Marketplaces (15)**
+
+- **algorithmic-pricing-guardrails** — Keeps an automated repricer honest and out of trouble: forecast-then-optimize pricing from the Zalando production blueprint, collusion warning signs from the pricing-algorithm research, and a price-history audit that flags below-cost prices,...
+- **ebay-digital-goods-gate** — The gate before any eBay listing of a digital product: eBay only lets approved sellers list electronically delivered goods, and a normal listing with the file emailed after is still electronic delivery.
+- **etsy-digital-file-packager** — Checks a digital-file package directory against Etsy's upload rules before it is attached to a listing: 5 files, 20 MB each, file-name rules, accepted types, and the SVG/DXF trap (vector files are not accepted loose and must travel inside a .zip).
+- **etsy-listing-validator** — Validates an Etsy listing payload against Etsy's published limits before it is published or pushed through the API: title length, tag count and length, price floor, quantity, digital file count and size, photos and videos.
+- **etsy-pod-pricing-calculator** — Prices an Etsy print-on-demand or digital listing so it actually makes money: Etsy fees (listing, transaction, payment processing, Offsite Ads), provider base cost and shipping, profit, margin, and the break-even price.
+- **etsy-search-optimizer** — Scores an Etsy listing draft against Etsy's own search rules (Seller Handbook, "How Etsy Search Works", Aug 2025) and the Oct/Nov 2026 AI rules: keyword in title and tags, all 13 tag slots, description and attributes, photos, return policy, the...
+- **inkscape-cli-batch-exporter** — Validates a manifest of SVG files and builds exact Inkscape headless export commands (png/pdf/svg/ps/eps/emf/wmf, DPI, export area, plain-svg, text-to-path). Rejects dxf: it is not a built-in export type, it is an extension.
+- **laser-vector-file-checker** — Checks an SVG file for laser cutting and engraving before it ships: millimeter units, strokes vs fills, color-coded cut/score/engrave layers, no live text, no embedded raster images, no duplicate or open paths, and the 90 vs 96 DPI scale trap.
+- **lightburn-import-checker** — Checks a vector file against LightBurn's import rules before it ships to a buyer: live text and embedded rasters fail, gradients/patterns/ masks/filters warn, colours map to layers, open stroked paths warn, and DXF units are flagged for a size check.
+- **parametric-cnc-pack** — Generates parametric CNC/laser cut-ready SVG files and packs them into Etsy-compliant .zip files from a single spec (dimensions, corner radius, mounting holes, border inset). Zero-dependency stdlib Python.
+- **pod-order-validator** — Validates a print-on-demand order payload offline against the Printify v1 API and the Printful v2 API before it ever touches an API: line-item shapes, shipping codes, address fields, Express contact rules, recipient fields, placements and file...
+- **shopify-product-validator** — Validates a Shopify Admin API product-create payload offline and prices the store itself: Basic is $39/month ($29 billed yearly) plus 2.9% + 30c per order, so it breaks the $0 rule.
+- **stl-marketplace-picker** — Picks where to list a 3D print, laser-cut, or CNC digital file by net payout: commission fees across Printables, MakerWorld, Thangs, MyMiniFactory, CGTrader, Cults3D, Etsy, and Patreon, plus monthly fees, free-only platforms, and licensing.
+- **svg-to-dxf-converter** — Converts an SVG cut file to DXF R12 ASCII with pure Python, stdlib only: path commands, rect/circle/ellipse/line/polygon/polyline, transforms, viewBox-to-mm scaling, curve flattening, LWPOLYLINE output.
+- **woocommerce-downloadable-product-validator** — Validates a WooCommerce REST API v3 downloadable-product payload offline: simple type, virtual AND downloadable both on (virtual alone still shows shipping fields), downloads with name and URL, download limit and expiry.
+
+**Lane 2 — Websites / SEO / Publishing (15)**
+
+- **audiobook-acx-spec-checker** — Check audiobook files against the ACX submission spec before upload: constant-bitrate MP3 192 kbps or higher at 44.1 kHz (variable bitrate is the most common rejection), one file per chapter plus opening and closing credits, with room tone,...
+- **expired-domain-diligence** — Evaluate an expired domain before any money moves: metric checks (age, referring domains, backlink quality), Wayback Machine history verification, red flags that force rejection, marketplaces, and the four monetization paths (flipping,...
+- **ghost-api-publisher** — Publish and read Ghost content through its two APIs: validate Content API requests (read-only, key in query string, include authors/tags, filters, pagination) and Admin API post payloads (draft-first, visibility, tags, authors), and build the...
+- **hugo-pseo-site-builder** — Build a programmatic SEO site with Hugo: validate the site config (baseURL must be the real production HTTPS URL, theme set), validate every content file's front matter (title, date, draft flag, explicit slug), catch duplicate slugs that would...
+- **kdp-book-publisher** — Publish a book on Amazon KDP from the numbers up: eBook and paperback royalty math (70%/35% eBook bands, delivery fee, print royalty minus printing cost), the sales volume needed for a monthly target, and a manuscript pre-flight check against KDP's...
+- **medium-partner-program-auditor** — Audit a Medium story against the Partner Program rules before publishing: the hard rule that AI-generated writing cannot be paywalled (disclosed or not), disclosure requirements, the five-topic maximum, the ban on paywalling stories about Medium...
+- **newsletter-api-publisher** — Publish newsletter drafts through the Kit v4 and beehiiv v2 APIs: validate request specs (base URLs, auth, resources, pagination caps, rate limits), validate beehiiv Send API Create-post payloads (title plus blocks or body_content, explicit draft...
+- **paid-newsletter-planner** — Plan a paid newsletter from the fee math up: Substack vs Kit vs beehiiv vs Ghost net revenue per payment, break-even revenue for switching off Substack, pricing floors and annual-plan math, free-vs-paid structure, and the three compounding growth...
+- **pandoc-epub-builder** — Turn Markdown chapters into a KDP-ready EPUB with Pandoc: validate the book folder (metadata.yaml with title, author, language, cover image; numbered chapter files in order; images that exist), build the exact pandoc command (--split-level, --toc,...
+- **programmatic-seo-builder** — Build programmatic SEO pages from a structured dataset: the 3-facts-per-page data test, CSV dataset design, template rendering that fails loudly on a missing column, a 5-word-shingle overlap quality gate, and WordPress REST API draft publishing in...
+- **search-console-flywheel** — Run the Search Console flywheel: validate Search Analytics API query specs (property format, dates, dimensions, rowLimit), build the API request, and analyze Performance report exports to flag the pages worth fixing (high impressions with low CTR at...
+- **seo-starter-auditor** — Audit one rendered HTML page against the Google Search Central SEO Starter Guide before it ships: title, meta description, single h1, heading order, canonical, descriptive URL, image alt text, nofollow on untrusted links, and indexability.
+- **static-site-deployer** — Check a static site folder before deploying it free: verify index.html, robots.txt, and sitemap.xml are present, scan for secret files that must never be published, enforce Netlify and Cloudflare Pages file-count and file-size limits, track the...
+- **substack-launch-checklist** — Launch a Substack newsletter without missing the setup that makes it grow: the ten-item pre-launch checklist (publication name, one-line description, welcome page and email, About page, first post plus three drafts, recommendations, pledges,...
+- **wordpress-rest-publisher** — Publish and manage WordPress content through the REST API: validate post/page payloads (title, content, slug, status, categories, tags, media), check routes and methods against the wp/v2 endpoint map, pick the right authentication (Application...
+
+**Lane 1 — Software / Apps / Games (20)**
+
+- **chrome-extension-manifest-v3** — Builds browser extensions on Chrome Manifest V3, with Plasmo as the optional React/TypeScript framework. Use when building a browser extension, converting a Manifest V2 extension, or checking a manifest before submission to the Chrome Web Store.
+- **chrome-web-store-publish** — Packages and publishes a Chrome extension to the Chrome Web Store: manifest check, listing fields, beta labeling, and submission steps. Use when publishing a Manifest V3 extension, updating a listed extension, or preparing a beta release.
+- **electron-app-security-audit** — Audits an Electron desktop app against the official Electron security checklist: context isolation, no Node integration for remote content, sandboxing, preload via contextBridge, no remote module, CSP.
+- **firebase-rules-auditor** — Audits Firestore (and Realtime Database / Storage) security rules: flags test-mode allow-all rules, requires rules_version 2, and checks owner-scoped access.
+- **flutter-first-app** — Scaffolds and validates a first Flutter app: flutter create, the widget tree, hot reload, and the project layout. Use when starting a mobile app with Flutter, checking a Flutter project before first run, or deciding Flutter vs React Native.
+- **game-programming-patterns** — Structures game code so the game actually gets finished: game loop, update method, component, event queue, state, object pool, command, and spatial partition.
+- **generative-agent-memory-stream** — Builds believable LLM agents (NPCs, game characters, agentic apps) with the Generative Agents memory-stream architecture: observe, retrieve, plan, reflect.
+- **godot-first-game** — Ships a first 2D game with Godot Engine (free, MIT, royalty-free) following the official getting-started path and the "Your First Game" tutorial.
+- **godot-web-export** — Exports a Godot 4 game for the web and publishes it: export preset settings, local test server, and itch.io checklist.
+- **nature-of-code-simulation** — Builds living simulations for games: vectors and forces, particle systems, steering behaviors, cellular automata, fractals, genetic algorithms, and neural nets.
+- **netlify-deploy-checklist** — Pre-deploy checklist and validator for a Netlify deployment: netlify.toml shape, build command and publish directory, SPA fallback, functions directory, and env hygiene.
+- **plasmo-extension-scaffold** — Scaffolds and validates a browser extension built with the Plasmo framework (React + TypeScript, one codebase for Chrome, Edge, Firefox, Safari).
+- **procedural-content-generation** — Generates game content procedurally: search-based evolution, constructive dungeons, fractal/noise terrain, L-system grammars, and constraint solving.
+- **rapidapi-listing-pricing** — Lists an API on RapidAPI Hub and prices it: fee math, plan ladder, minimum price rule, and the proxy-secret check. Use when selling API access on RapidAPI Hub, pricing an API plan, or checking a RapidAPI listing before publishing.
+- **react-native-first-app** — Scaffolds and validates a first React Native app: environment setup, Expo vs bare workflow, and the project layout.
+- **stripe-checkout-subscription** — Sets up and validates a Stripe Checkout subscription: product and price, Checkout session, webhook fulfillment, and fee math.
+- **supabase-rls-auditor** — Audits a Supabase project's Row Level Security: every table a client can reach must have RLS enabled and at least one policy, and the service_role key must never appear in client code.
+- **tauri-app-scaffold** — Scaffolds and validates a Tauri 2.0 desktop/mobile app: create-tauri-app project, tauri.conf.json, and the capabilities permissions system. Use when starting a Tauri app, checking a Tauri project before build, or deciding Tauri vs Electron.
+- **vercel-deploy-checklist** — Pre-deploy checklist and validator for a Vercel deployment: vercel.json shape, build script, env-file hygiene, and the Hobby-plan commercial-use trap. Use when deploying a web app or API to Vercel, before the first deploy, or after a failed deploy.
+- **wasp-open-saas-starter** — Scaffolds and validates a micro-SaaS built on Wasp and the Open SaaS template: auth, Stripe subscriptions, Postgres, and one-command deploy.
+
+**Lane 4 — Faceless Content (15)**
+
+- **edge-tts-voiceover-planner** — Validate an edge-tts voiceover job (free Microsoft Edge online TTS, no key, no account) and plan it: voice name, rate/volume/pitch, duration estimate, and the exact CLI command.
+- **elevenlabs-free-tier-planner** — Plan ElevenLabs voiceover inside the free tier: character/credit math per script, single-generation limits, voice-settings validation, and a monthly budget check. Use when the voiceover needs a premium cloud voice and the free tier must cover it.
+- **faceless-shorts-pipeline** — Run a faceless YouTube Shorts engine end to end: topic in, published Short out, from a niche profile. Use for topic discovery, niche-profile design, script drafting, cost estimates, and the human draft checkpoint.
+- **faceless-video-generator** — Generate a complete faceless video from a topic: script, stock footage, voiceover, subtitles, music, HD render. Use for long-form and Shorts faceless videos in 9:16, 16:9, or 1:1, including batch generation.
+- **ffmpeg-short-form-ops** — Build and validate FFmpeg commands for faceless short-form video: trim, crop/scale to 9:16 vertical, concatenate clips, burn in subtitles, loudness-normalize audio, extract audio, and pull thumbnails.
+- **ftc-affiliate-disclosure-auditor** — Audit any faceless video or post for FTC endorsement disclosure compliance before it publishes. Use for every affiliate or brand post: when disclosure is required, where it must appear, and whether the language is plain enough.
+- **local-tts-voiceover** — Produce faceless-video voiceover with a fast, local, offline neural text-to-speech engine on CPU, no cloud, no account, no per-character billing. Use for narration scripts, voiceover planning, chunking, timing, and voice selection.
+- **long-form-to-shorts-clipper** — Turn a long-form video into ranked vertical Shorts: transcribe, detect highlights with a virality framework, dedupe overlapping candidates, and pick the top clips. Use for clipping podcasts, interviews, tutorials, and vlogs into 9:16 Shorts.
+- **moviepy-edit-decision-list** — Validate an edit decision list (EDL) for a faceless video and generate the MoviePy 2.x Python script that assembles it: cuts, 9:16 cover-crop, crossfades, voiceover/music mix, subtitles.
+- **remotion-composition-validator** — Validate a Remotion composition spec for a faceless video (frame, fps, duration in frames, scenes, TikTok-style captions) and generate the project scaffold: RemotionRoot, Composition component, config, and package.json.
+- **short-form-format-checker** — Probe a finished video file with ffprobe and check it against the YouTube Shorts and TikTok specs (frame, duration, fps, codecs, size) before upload. Use as the last gate before any platform upload, after assembly and before the API validators.
+- **tiktok-content-posting-validator** — Validate a TikTok Content Posting API direct-post job (video limits, caption, privacy, AI-generated flag) and interpret publish-status responses. Use when the Publisher loop posts a faceless video to TikTok through the API.
+- **whisper-transcription-planner** — Pick the right Whisper model for the hardware, validate a transcription job, check Whisper JSON output for timestamp and hallucination problems, and write SRT captions from it.
+- **youtube-data-api-upload-validator** — Validate a YouTube Data API v3 upload payload (title, description, tags, category, privacy, thumbnail) and cost a day's API calls against the default quota before anything is sent.
+- **youtube-monetization-originality-auditor** — Audit a faceless channel against YouTube monetization rules before it invests months of work: the reused-content and originality gate, the Feb 1, 2027 threshold change, and what the recommendation system actually optimizes for.
+
+**Lane 6 — Trading / DeFi / Compute (12)**
+
+- **alpaca-paper-trading-gate** — Gates an Alpaca paper-trading setup: paper must be true, host must be paper-api.alpaca.markets, keys must come from environment variables (never in code or config), no margin, no options, max 10% per position, every market order needs a stop-loss or...
+- **amm-lvr-auditor** — Audits a hypothetical AMM liquidity position with Loss-Versus-Rebalancing (LVR) from Milionis, Moallemi, Roughgarden and Zhang (2022), for constant-product (Uniswap v2) and concentrated-liquidity (Uniswap v3) pools: fees must beat LVR, not...
+- **backtest-overfitting-probability-auditor** — Estimates the Probability of Backtest Overfitting (PBO) with Combinatorially Symmetric Cross-Validation (CSCV) from Bailey, Borwein, Lopez de Prado and Zhu (2015): the chance the in-sample winning strategy underperforms the median out of sample.
+- **backtrader-strategy-auditor** — Audits a Backtrader strategy file and Cerebro runner for paper/backtest-only use: bt.Strategy structure, indicators in __init__, next() logic, look-ahead reads (data[1] is future data), commission and sizer set, analyzers attached.
+- **binance-public-data-fetcher** — Fetches public Binance market data (klines) with no API key from the public mirror data-api.binance.vision, and validates it: monotonic timestamps, OHLC sanity, gap detection, incomplete last candle dropped.
+- **ccxt-public-market-data** — Validates CCXT public market data (OHLCV candles) and exchange capability tables: monotonic timestamps, OHLC sanity, gap detection, and a hard block on any private method (fetchBalance, createOrder) being planned.
+- **deflated-sharpe-auditor** — Audits a backtested Sharpe ratio with the Deflated Sharpe Ratio (DSR) from Bailey and Lopez de Prado (2014): corrects for how many strategies were tried, track-record length, and non-Normal returns. DSR above 0.95 is the significance bar.
+- **freqtrade-paper-backtester** — Validates a Freqtrade strategy file and config for paper/backtest-only use: required methods and attributes, stoploss sanity, look-ahead traps (iloc[-1]), dry_run must be true, no API keys in config, static pairlist for reproducible backtests.
+- **hummingbot-paper-trading-setup** — Validates a Hummingbot paper-trading config: exchange must be the keyless binance_paper_trade connector (or paper_trade_enabled on), no live connector, no API key or wallet fields, spreads at the docs' 1% beginner guidance, inventory skew on.
+- **quantconnect-lean-strategy-checker** — Statically checks a QuantConnect LEAN Python algorithm file for paper/backtest-only use: QCAlgorithm structure, Initialize dates/cash/subscriptions, OnData logic, warm-up, risk guard, and no live brokerage wired in. It does not install or run LEAN.
+- **uniswap-v3-position-planner** — Plans and validates a Uniswap v3 concentrated-liquidity position on paper: fee tier to tick spacing, range endpoints divisible by the spacing, ticks in range, token composition from liquidity L and the current price (whitepaper formulas).
+- **vectorbt-backtest-auditor** — Audits a vectorbt backtest result for honesty: fees and slippage must be set, freq must be recorded, signals must be shifted one bar (unshifted signals are look-ahead), trial count must be recorded, out-of-sample window must exist, trades must beat...
+
+**Coding Languages (20)**
+
+- **bash-basics** — One skill per language: the working core of Bash — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **cpp-basics** — One skill per language: the working core of C++ — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **csharp-basics** — One skill per language: the working core of C# — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **dart-basics** — One skill per language: the working core of Dart — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **go-basics** — One skill per language: the working core of Go — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **haskell-basics** — One skill per language: the working core of Haskell — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **html-css-basics** — One skill per language: the working core of HTML and CSS — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **java-basics** — One skill per language: the working core of Java — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **javascript-basics** — One skill per language: the working core of JavaScript — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **kotlin-basics** — One skill per language: the working core of Kotlin — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **language-runtime-selector** — Selects the right programming language, $0 toolchain, and verified open-access learning resources from a 16-language catalog for a specific build target under constrained hardware (CPU-only, 8 GB RAM, Windows 11 PowerShell 5.1) while flagging...
+- **lua-basics** — One skill per language: the working core of Lua — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **php-basics** — One skill per language: the working core of PHP — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **python-basics** — One skill per language: the working core of Python — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **r-basics** — One skill per language: the working core of R — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **ruby-basics** — One skill per language: the working core of Ruby — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **rust-basics** — One skill per language: the working core of Rust — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **sql-basics** — One skill per language: the working core of SQL — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **swift-basics** — One skill per language: the working core of Swift — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
+- **typescript-basics** — One skill per language: the working core of TypeScript — syntax and idioms, common patterns, a runnable example set, and common pitfalls.
 ## Fun (14)
 
 The quantum labs and the herbalism skills. The ones I build because they are interesting.
