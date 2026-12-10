@@ -1,12 +1,12 @@
 # Skills
 
-298 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. Most skill files are not here: the ones published in this repository are in its `skills/`, `plugins/`, `.claude/` and `research/` folders, under the licences in `README.md`, and the others carry no licence from this repository.
+303 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. Most skill files are not here: the ones published in this repository are in its `skills/`, `plugins/`, `.claude/` and `research/` folders, under the licences in `README.md`, and the others carry no licence from this repository.
 
 Product, company and platform names are used only to say what a skill works with; this project is not affiliated with or endorsed by any of them. The trading and finance skills are educational: they analyse, backtest or paper-trade, and none of them is financial advice. Several skills draw on books or code under their own licences, some of them non-commercial.
 
-Total: 298 skills in this list. 11 more exist outside it: 3 draft skills, 1 plant identification skill in a plugin, 6 learned playbooks, and calming-parent-ai, for 309 altogether.
+Total: 303 skills in this list. 6 more exist outside it: 3 draft skills, 1 plant identification skill in a plugin, 1 learned playbook, and calming-parent-ai, for 309 altogether.
 
-## Work (252)
+## Work (257)
 
 The skills the models use to work. The Planetary Council first, then the checks and utilities, then verification, RAG, attention, ReAct, training, eval, and the tools that hold the rest together.
 
@@ -23,14 +23,19 @@ The skills the models use to work. The Planetary Council first, then the checks 
 - **pluto** — Pluto, the council's shadow analyst: what a system hides, what must end, hidden value and existential risk. Use for hard questions about endings or change. Not for surface facts or engineering.
 - **planet-x** — Planet X, the council's independent fact-checker: splits text into single claims and checks each against primary sources; sensitive material goes in a marked appendix. Not for casual questions.
 - **moon** — Reflector and question asker for the council. Restates each position back in plain words, separates claims from assumptions, and asks the one question nobody else asked.
+- **canonical-count-check** — Names the one source for a number before it is stated, and recounts it from that source at write time; a number with no home does not ship.
 - **checksum-verify** — Prints full file hashes, checks a download against its published SHA-256 or a SHA256SUMS file, and compares two folders file by file. Refuses empty or malformed hashes.
 - **decoding-controller** — Configures Axis 4 decoding parameters (temperature, N candidates, effort, schema), blocks Claude 5.x HTTP 400 traps, and resolves vote splits.
+- **draft-stale-check** — Lists a draft's load-bearing facts with where their truth lives, and re-verifies them at send time, not draft time.
 - **evidence-tag-audit** — Counts [V] [T] [R] [U] [I] evidence tags against a stated count or an older version, and flags percent gaps, links never opened and numbers with no tag.
+- **handoff-delivery-verification** — Treats a send as delivered only on confirmation: bounces are read for their status code and reported, never assumed away.
 - **local-model** — Sends small text jobs to the free local model through the ask_local_model tool, such as tagging notes or a rough summary of one short workspace file. Not for facts, exact lists, long files or final drafts.
 - **mutation-check-runner** — Plants one bug at a time in a copy of a project and reports which named test caught it; crashes and all-tests-failed runs count as suspect, not caught.
 - **note-finder** — Finds team notes that mention a word and quotes them with their note IDs. Use when someone asks what the notes say about a service, owner or schedule. Not for adding or deleting notes.
 - **pdf-book-splitter** — Slices textbooks and PDFs into <500-line Markdown chapter files with exact [Page X] anchors and a JSON manifest for progressive disclosure.
 - **powershell51-check** — Checks PowerShell commands for what Windows PowerShell 5.1 can't run (&&, ??, ternary, -NoNewline) and this PC's traps: Start-Process -Wait, case-only variable names, python3.
+- **pre-handoff-privacy-scan** — Scans the exact outbound set in two layers, secrets plus private terms and entities, before anything leaves; a secrets-only scan would pass a personal-data leak clean.
+- **pre-push-safety-check** — Blocks a push carrying family names, ID numbers, personal emails, licence mix-ups or unsourced numbers; passed 22 planted-fault tests before it was trusted.
 - **privacy-sweep** — Finds names, places, emails, phone numbers and addresses before files are shared, from a private watch list kept out of git; reports by category and replaces names with roles.
 - **prompt-wording-lint** — Lints a prompt against the word-choice rules: personas, all-caps commands, soft requests, vague standards, rare words, undefined method words, rules without reasons.
 - **pypi-release-gate** — Checks PyPI releases before install: 14 days old, not yanked, right Python, no listed vulnerabilities; writes hash-pinned lines and picks the newest eligible release.
