@@ -1,6 +1,8 @@
 # Skills
 
-298 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. The skill files themselves are not here.
+298 skills built for fun, work, and personal use, from my models. This page lists each skill by name and a one-line description only. Most skill files are not here: the ones published in this repository are in its `skills/`, `plugins/`, `.claude/` and `research/` folders, under the licences in `README.md`, and the others carry no licence from this repository.
+
+Product, company and platform names are used only to say what a skill works with; this project is not affiliated with or endorsed by any of them. The trading and finance skills are educational: they analyse, backtest or paper-trade, and none of them is financial advice. Several skills draw on books or code under their own licences, some of them non-commercial.
 
 Total: 298 skills in this list. 11 more exist outside it: 3 draft skills, 1 plant identification skill in a plugin, 6 learned playbooks, and calming-parent-ai, for 309 altogether.
 
